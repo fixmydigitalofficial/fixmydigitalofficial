@@ -1,13 +1,15 @@
 FixMyDigital
-FixMyDigital provides technology tutorials, Windows guides, Android troubleshooting, SEO tips, and software solutions.
+FixMyDigital provides simple, practical solutions for everyday tech problems.
 
 🌐 Website: https://fixmydigital.net
 
-Popular Topics
-Windows 11 Tutorials
-Android Fixes
-Gmail Troubleshooting
-SEO Guides
-Software Reviews
-Connect
-Website: https://fixmydigital.net
+Topics Covered
+Android & iPhone Troubleshooting
+Windows & Mac Fixes
+Wi‑Fi & Internet Problems
+Gmail & Email Solutions
+WhatsApp & App Issues
+Online Security & Privacy
+AI & Software Help
+Website
+https://fixmydigital.net
